@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/xavierisdeadasheck15/Health-Bar-Global-UI/refs/heads/main/MainSource.lua"))()
