@@ -161,6 +161,10 @@ Make sure it is in `StarterPlayerScripts` as a **LocalScript**, so it runs on th
 - Rig mode scans Workspace descendants, so NPCs inside folders are found and newly spawned NPCs are picked up automatically.
 - Player bars are rebuilt automatically after a respawn.
 
+## WARNING
+
+- Even if this script does not contain exploit or cheat, you will still get **flagged by roblox's moderator** and get you a warning, and using it very often lead to being **suspended**, worse, **Permanent ban**, so be careful where you using it unless you know the risk
+
 ## Settings
 
 All tunable values are at the top of `MainSource.lua` in the `CONFIG` table:
